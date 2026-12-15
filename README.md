@@ -58,5 +58,5 @@ Vietnamese (native) · English (academic and professional use) · Mandarin Chine
 ## Contact
 
 - Email: *qcquynhnhu2005@gmail.com*
-- LinkedIn: *(https://www.linkedin.com/in/nhupham5/)*
+- LinkedIn: *https://www.linkedin.com/in/nhupham5/*
 - Location: Ho Chi Minh City, Vietnam / Taipei, Taiwan
